@@ -1,4 +1,4 @@
-# dataset (download it from Kaggle, see README.txt)
+# dataset (download it from Kaggle, see README.md)
 Dataset/
 *.zip
 *.cache
@@ -8,7 +8,7 @@ Dataset/
 !Outputs/finetuned/best.pt
 *.part
 
-# stock clip used for the demo, download it from the link in README.txt
+# stock clip used for the demo, download it from the link in README.md
 Outputs/demo_input.mp4
 
 # assignment brief
