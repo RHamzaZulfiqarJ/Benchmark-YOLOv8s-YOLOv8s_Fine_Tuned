@@ -1,0 +1,18 @@
+# dataset (download it from Kaggle, see README.txt)
+Dataset/
+*.zip
+*.cache
+
+# model weights are not uploaded to github
+*.pt
+*.part
+
+# stock clip used for the demo, download it from the link in README.txt
+Outputs/demo_input.mp4
+
+# assignment brief
+Computer_Vision_Assignment_2*.docx
+
+.ipynb_checkpoints/
+__pycache__/
+~$*
