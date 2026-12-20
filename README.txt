@@ -2,8 +2,8 @@ AI 375 Computer Vision - Assignment 2
 Small Object Detection Using YOLOv8: Baseline vs Fine-Tuned Model
 =====================================================================
 
-Name: ____________________    Roll No: ______________
-GitHub repository: <add repository link here>
+Name: Hamza Zulfiqar    Roll No: F2023376057
+GitHub repository: https://github.com/RHamzaZulfiqarJ/Benchmark-YOLOv8s-YOLOv8s_Fine_Tuned
 
 
 1. CONTENTS
@@ -20,7 +20,8 @@ Outputs/
                             baseline_preds.pkl (test-set predictions),
                             baseline_samples.png, samples/ (ground truth and
                             baseline images), demo_output.mp4 (20 s demo)
-  finetuned/                train_config.yaml (all training arguments),
+  finetuned/                best.pt (fine-tuned model weights),
+                            train_config.yaml (all training arguments),
                             finetuned_results.csv, finetuned_preds.pkl,
                             finetuned_test_10_classes.csv, comparison_table.csv,
                             comparison_graph.png, loss_curves.png,
@@ -36,10 +37,9 @@ Outputs/
                             the 720p version from
                             https://mixkit.co/free-stock-video/busy-intersection-aerial-view-60/
 
-Model weights are not in the GitHub repository. best.pt (the fine-tuned
-model) is submitted separately; the notebooks expect it at
-Outputs/runs/yolov8s_visdrone/weights/best.pt. yolov8s.pt is downloaded
-automatically by Ultralytics.
+best.pt is the only weight file in the repository (the epoch checkpoints
+and last.pt are left out). yolov8s.pt is downloaded automatically by
+Ultralytics.
 
 
 2. DATASET
@@ -138,8 +138,9 @@ non-deterministic GPU operations.
    trains the model (about 1.5 hours on a T4), evaluates it on the same test
    images, compares it with the baseline results from step 2, makes the
    graphs and sample images and records the fine-tuned demo. To use the
-   provided best.pt instead of training again, put it in
-   Outputs/runs/yolov8s_visdrone/weights/ and skip the training cell.
+   provided best.pt instead of training again, copy Outputs/finetuned/best.pt
+   to Outputs/runs/yolov8s_visdrone/weights/best.pt and skip the training
+   cell.
 On Colab, run !pip install ultralytics==8.4.225 first and change the paths
 at the top of the notebooks to the Drive folder.
 

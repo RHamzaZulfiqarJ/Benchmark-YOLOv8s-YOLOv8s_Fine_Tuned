@@ -3,8 +3,9 @@ Dataset/
 *.zip
 *.cache
 
-# model weights are not uploaded to github
+# model weights are not uploaded to github, except the final best.pt
 *.pt
+!Outputs/finetuned/best.pt
 *.part
 
 # stock clip used for the demo, download it from the link in README.txt
