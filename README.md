@@ -12,7 +12,6 @@ AI 375 Computer Vision, Assignment 2
 |---|---|
 | `baseline_yolov8s.ipynb` | Baseline: pretrained `yolov8s.pt` (COCO) evaluated on the VisDrone test-dev split without any training, sample images and its real-time demo |
 | `finetune_yolov8s.ipynb` | Fine-tuning of YOLOv8s on VisDrone, evaluation on the same test split, comparison with the baseline, graphs, sample images and the real-time demo |
-| `CV_Assignment2_Report.docx` | Technical report |
 | `Outputs/baseline/` | `baseline_results.csv` (all metrics and timings), `baseline_preds.pkl` (test-set predictions), `baseline_samples.png`, `samples/` (ground truth and baseline images), `demo_output.mp4` (20 s demo) |
 | `Outputs/finetuned/` | `best.pt` (fine-tuned model weights), `train_config.yaml` (all training arguments), `finetuned_results.csv`, `finetuned_preds.pkl`, `finetuned_test_10_classes.csv`, `comparison_table.csv`, `comparison_graph.png`, `loss_curves.png`, `confidence_comparison.png`, `sample_confidence.csv`, `samples_gt_baseline_finetuned.png`, `samples/`, `test_10_classes/` (PR curves, confusion matrix), `demo_output.mp4` (20 s demo) |
 | `Outputs/runs/yolov8s_visdrone/` | Ultralytics training run: `results.csv` (losses and metrics for every epoch), `args.yaml` and plots |
