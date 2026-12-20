@@ -1,11 +1,5 @@
 # Small Object Detection Using YOLOv8: Baseline vs Fine-Tuned Model
 
-AI 375 Computer Vision, Assignment 2
-
-**Name:** Hamza Zulfiqar  
-**Roll No:** F2023376057  
-**GitHub repository:** https://github.com/RHamzaZulfiqarJ/Benchmark-YOLOv8s-YOLOv8s_Fine_Tuned
-
 ## 1. Contents
 
 | File / folder | What it is |
